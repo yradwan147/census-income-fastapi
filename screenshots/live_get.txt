@@ -1,2 +1,0 @@
-{"message":"Welcome to the Census Income API"}
-HTTP 200
