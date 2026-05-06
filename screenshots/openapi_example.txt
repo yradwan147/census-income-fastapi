@@ -1,0 +1,150 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Census Income API",
+        "description": "Predicts whether a US-census record's salary is above $50k.",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/": {
+            "get": {
+                "summary": "Root",
+                "description": "GET / \u2014 landing message.",
+                "operationId": "root__get",
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/predict": {
+            "post": {
+                "summary": "Predict",
+                "description": "POST /predict \u2014 return the predicted salary band for a record.",
+                "operationId": "predict_predict_post",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/CensusRecord"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful Response",
+                        "content": {
+                            "application/json": {
+                                "schema": {}
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation Error",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/HTTPValidationError"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "CensusRecord": {
+                "properties": {
+                    "age": {
+                        "type": "integer",
+                        "title": "Age",
+                        "example": 39
+                    },
+                    "workclass": {
+                        "type": "string",
+                        "title": "Workclass",
+                        "example": "State-gov"
+                    },
+                    "fnlgt": {
+                        "type": "integer",
+                        "title": "Fnlgt",
+                        "example": 77516
+                    },
+                    "education": {
+                        "type": "string",
+                        "title": "Education",
+                        "example": "Bachelors"
+                    },
+                    "education-num": {
+                        "type": "integer",
+                        "title": "Education-Num",
+                        "example": 13
+                    },
+                    "marital-status": {
+                        "type": "string",
+                        "title": "Marital-Status",
+                        "example": "Never-married"
+                    },
+                    "occupation": {
+                        "type": "string",
+                        "title": "Occupation",
+                        "example": "Adm-clerical"
+                    },
+                    "relationship": {
+                        "type": "string",
+                        "title": "Relationship",
+                        "example": "Not-in-family"
+                    },
+                    "race": {
+                        "type": "string",
+                        "title": "Race",
+                        "example": "White"
+                    },
+                    "sex": {
+                        "type": "string",
+                        "title": "Sex",
+                        "example": "Male"
+                    },
+                    "capital-gain": {
+                        "type": "integer",
+                        "title": "Capital-Gain",
+                        "example": 2174
+                    },
+                    "capital-loss": {
+                        "type": "integer",
+                        "title": "Capital-Loss",
+                        "example": 0
+                    },
+                    "hours-per-week": {
+                        "type": "integer",
+                        "title": "Hours-Per-Week",
+                        "example": 40
+                    },
+                    "native-country": {
+                        "type": "string",
+                        "title": "Native-Country",
+                        "example": "United-States"
+                    }
+                },
+                "type": "object",
+                "required": [
+                    "age",
+                    "workclass",
+                    "fnlgt",
+                    "education",
+                    "education-num",
+                    "marital-status",
+                    "occupation",
+                    "relationship",
+                    "race",
+                    "sex",

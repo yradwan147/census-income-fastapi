@@ -1,0 +1,117 @@
+Overall:  precision=0.7921  recall=0.5652  F1=0.6597
+
+=== Slice metrics for feature: workclass ===
+  workclass='?'  n=389  precision=0.8000  recall=0.3810  F1=0.5161
+  workclass='Federal-gov'  n=191  precision=0.8163  recall=0.5714  F1=0.6723
+  workclass='Local-gov'  n=387  precision=0.7582  recall=0.6273  F1=0.6866
+  workclass='Private'  n=4578  precision=0.8080  recall=0.5465  F1=0.6520
+  workclass='Self-emp-inc'  n=212  precision=0.7982  recall=0.7373  F1=0.7665
+  workclass='Self-emp-not-inc'  n=498  precision=0.7248  recall=0.5032  F1=0.5940
+  workclass='State-gov'  n=254  precision=0.7576  recall=0.6849  F1=0.7194
+  workclass='Without-pay'  n=4  precision=1.0000  recall=1.0000  F1=1.0000
+
+=== Slice metrics for feature: education ===
+  education='10th'  n=183  precision=1.0000  recall=0.0833  F1=0.1538
+  education='11th'  n=225  precision=1.0000  recall=0.2727  F1=0.4286
+  education='12th'  n=98  precision=1.0000  recall=0.4000  F1=0.5714
+  education='1st-4th'  n=23  precision=1.0000  recall=1.0000  F1=1.0000
+  education='5th-6th'  n=62  precision=1.0000  recall=0.5000  F1=0.6667
+  education='7th-8th'  n=141  precision=1.0000  recall=0.0000  F1=0.0000
+  education='9th'  n=115  precision=1.0000  recall=0.3333  F1=0.5000
+  education='Assoc-acdm'  n=198  precision=0.7742  recall=0.5106  F1=0.6154
+  education='Assoc-voc'  n=273  precision=0.8065  recall=0.3968  F1=0.5319
+  education='Bachelors'  n=1053  precision=0.7394  recall=0.8133  F1=0.7746
+  education='Doctorate'  n=77  precision=0.8421  recall=0.8421  F1=0.8421
+  education='HS-grad'  n=2085  precision=0.9600  recall=0.2087  F1=0.3429
+  education='Masters'  n=369  precision=0.8111  recall=0.8502  F1=0.8302
+  education='Preschool'  n=10  precision=1.0000  recall=1.0000  F1=1.0000
+  education='Prof-school'  n=116  precision=0.8427  recall=0.8929  F1=0.8671
+  education='Some-college'  n=1485  precision=0.7949  recall=0.3357  F1=0.4721
+
+=== Slice metrics for feature: marital-status ===
+  marital-status='Divorced'  n=920  precision=0.9394  recall=0.3010  F1=0.4559
+  marital-status='Married-AF-spouse'  n=4  precision=1.0000  recall=0.0000  F1=0.0000
+  marital-status='Married-civ-spouse'  n=2950  precision=0.7802  recall=0.6231  F1=0.6929
+  marital-status='Married-spouse-absent'  n=96  precision=1.0000  recall=0.1250  F1=0.2222
+  marital-status='Never-married'  n=2126  precision=1.0000  recall=0.2621  F1=0.4154
+  marital-status='Separated'  n=209  precision=1.0000  recall=0.3684  F1=0.5385
+  marital-status='Widowed'  n=208  precision=1.0000  recall=0.1053  F1=0.1905
+
+=== Slice metrics for feature: occupation ===
+  occupation='?'  n=389  precision=0.8000  recall=0.3810  F1=0.5161
+  occupation='Adm-clerical'  n=726  precision=0.7021  recall=0.3438  F1=0.4615
+  occupation='Armed-Forces'  n=3  precision=1.0000  recall=1.0000  F1=1.0000
+  occupation='Craft-repair'  n=821  precision=0.8382  recall=0.3149  F1=0.4578
+  occupation='Exec-managerial'  n=838  precision=0.8121  recall=0.7078  F1=0.7564
+  occupation='Farming-fishing'  n=193  precision=0.6667  recall=0.2143  F1=0.3243
+  occupation='Handlers-cleaners'  n=273  precision=0.5000  recall=0.3333  F1=0.4000
+  occupation='Machine-op-inspct'  n=378  precision=0.7500  recall=0.2553  F1=0.3810
+  occupation='Other-service'  n=667  precision=1.0000  recall=0.1923  F1=0.3226
+  occupation='Priv-house-serv'  n=26  precision=1.0000  recall=1.0000  F1=1.0000
+  occupation='Prof-specialty'  n=828  precision=0.8000  recall=0.7857  F1=0.7928
+  occupation='Protective-serv'  n=136  precision=0.6471  recall=0.2619  F1=0.3729
+  occupation='Sales'  n=729  precision=0.7584  recall=0.5885  F1=0.6628
+  occupation='Tech-support'  n=189  precision=0.8462  recall=0.4314  F1=0.5714
+  occupation='Transport-moving'  n=317  precision=0.7917  recall=0.2969  F1=0.4318
+
+=== Slice metrics for feature: relationship ===
+  relationship='Husband'  n=2590  precision=0.7825  recall=0.6274  F1=0.6964
+  relationship='Not-in-family'  n=1702  precision=0.9630  recall=0.2766  F1=0.4298
+  relationship='Other-relative'  n=178  precision=1.0000  recall=0.3750  F1=0.5455
+  relationship='Own-child'  n=1019  precision=1.0000  recall=0.1765  F1=0.3000
+  relationship='Unmarried'  n=702  precision=1.0000  recall=0.2444  F1=0.3929
+  relationship='Wife'  n=322  precision=0.7589  recall=0.5944  F1=0.6667
+
+=== Slice metrics for feature: race ===
+  race='Amer-Indian-Eskimo'  n=71  precision=0.8333  recall=0.5000  F1=0.6250
+  race='Asian-Pac-Islander'  n=193  precision=0.7581  recall=0.7581  F1=0.7581
+  race='Black'  n=599  precision=0.7556  recall=0.5231  F1=0.6182
+  race='Other'  n=55  precision=0.6667  recall=0.6667  F1=0.6667
+  race='White'  n=5595  precision=0.7964  recall=0.5588  F1=0.6568
+
+=== Slice metrics for feature: sex ===
+  sex='Female'  n=2126  precision=0.7891  recall=0.4335  F1=0.5596
+  sex='Male'  n=4387  precision=0.7925  recall=0.5882  F1=0.6752
+
+=== Slice metrics for feature: native-country ===
+  native-country='?'  n=125  precision=0.7000  recall=0.6774  F1=0.6885
+  native-country='Cambodia'  n=3  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Canada'  n=22  precision=0.7143  recall=0.6250  F1=0.6667
+  native-country='China'  n=18  precision=0.8889  recall=1.0000  F1=0.9412
+  native-country='Columbia'  n=6  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Cuba'  n=19  precision=1.0000  recall=0.8000  F1=0.8889
+  native-country='Dominican-Republic'  n=8  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Ecuador'  n=5  precision=1.0000  recall=0.5000  F1=0.6667
+  native-country='El-Salvador'  n=20  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='England'  n=14  precision=0.7500  recall=0.7500  F1=0.7500
+  native-country='France'  n=5  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Germany'  n=32  precision=0.8182  recall=0.6923  F1=0.7500
+  native-country='Greece'  n=7  precision=1.0000  recall=0.5000  F1=0.6667
+  native-country='Guatemala'  n=13  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Haiti'  n=6  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Honduras'  n=4  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Hong'  n=8  precision=0.5000  recall=1.0000  F1=0.6667
+  native-country='Hungary'  n=3  precision=1.0000  recall=0.5000  F1=0.6667
+  native-country='India'  n=21  precision=0.7000  recall=0.8750  F1=0.7778
+  native-country='Iran'  n=12  precision=0.6000  recall=0.6000  F1=0.6000
+  native-country='Ireland'  n=5  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Italy'  n=14  precision=0.7500  recall=0.7500  F1=0.7500
+  native-country='Jamaica'  n=13  precision=0.0000  recall=1.0000  F1=0.0000
+  native-country='Japan'  n=11  precision=0.7500  recall=0.7500  F1=0.7500
+  native-country='Laos'  n=4  precision=1.0000  recall=0.0000  F1=0.0000
+  native-country='Mexico'  n=114  precision=1.0000  recall=0.3333  F1=0.5000
+  native-country='Nicaragua'  n=7  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Peru'  n=5  precision=1.0000  recall=0.0000  F1=0.0000
+  native-country='Philippines'  n=35  precision=1.0000  recall=0.6875  F1=0.8148
+  native-country='Poland'  n=14  precision=0.3333  recall=0.5000  F1=0.4000
+  native-country='Portugal'  n=6  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Puerto-Rico'  n=22  precision=0.8333  recall=0.8333  F1=0.8333
+  native-country='Scotland'  n=3  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='South'  n=13  precision=0.2000  recall=0.5000  F1=0.2857
+  native-country='Taiwan'  n=11  precision=0.8000  recall=1.0000  F1=0.8889
+  native-country='Thailand'  n=5  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Trinadad&Tobago'  n=3  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='United-States'  n=5870  precision=0.7974  recall=0.5512  F1=0.6518
+  native-country='Vietnam'  n=5  precision=1.0000  recall=1.0000  F1=1.0000
+  native-country='Yugoslavia'  n=2  precision=1.0000  recall=1.0000  F1=1.0000
+
